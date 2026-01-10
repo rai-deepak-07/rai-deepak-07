@@ -10,7 +10,7 @@ Hi, I’m Deepak. I’m an MCA student at PSIT with a strong interest in buildin
 ![](https://github-readme-activity-graph.vercel.app/graph?username=rai-deepak-07&theme=react-dark&hide_border=true)
 
 ## 🧠 LeetCode
-[![LeetCode](https://img.shields.io/badge/LeetCode-50%20Days%20Completed-orange?style=for-the-badge&logo=leetcode)](https://leetcode.com/rai_deepak_07/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-50%20Days%20Completed-orange?style=for-the-badge&logo=leetcode)](https://leetcode.com/rai-deepak-07/)
 
 ![](https://leetcard.jacoblin.cool/rai-deepak-07?theme=dark&font=Karma&ext=contest)
 
