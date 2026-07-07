@@ -1,5 +1,14 @@
 # 💫 About Me:
-Hi, I’m Deepak. I’m an MCA student at PSIT with a strong interest in building efficient and impactful software. I enjoy solving problems using code and have strong proficiency in Python, MySQL, and ReactJs.<br><br>My primary focus is on Data Structures and Algorithms (DSA), which I practice regularly to improve my problem-solving and coding skills. I also enjoy working on web development projects using HTML, CSS, JavaScript, ReactJs, RESTful APIs, and Bootstrap.<br><br>I aim to become a skilled backend or full stack developer, and I’m continuously learning through new projects.<br><br>I’m currently looking for internship opportunities in backend development, full stack positions, or Python-based roles where I can contribute, learn, and grow alongside experienced teams.<br><br>Let’s connect if you’re passionate about tech, coding, or building real-world solutions!  
+Hi, I’m **Deepak Raikwar**, an **MCA graduate** with a strong interest in building efficient and impactful software. I enjoy solving problems through code and have strong proficiency in **Python, MySQL, and React.js**.
+
+My primary focus is on **Data Structures and Algorithms (DSA)**, which I practice regularly to strengthen my problem-solving and coding skills. I also enjoy building web applications using **HTML, CSS, JavaScript, React.js, RESTful APIs, and Bootstrap**.
+
+I aim to become a skilled **Backend** or **Full-Stack Developer**, and I’m continuously learning by working on new projects.
+
+I’m currently looking for **full-time opportunities** in backend development, full-stack development, or Python-based roles where I can contribute, learn, and grow alongside experienced teams.
+
+Let’s connect if you’re passionate about technology, coding, or building real-world solutions!
+
 
 ## ![](https://komarev.com/ghpvc/?username=rai-deepak-07&style=for-the-badge&color=blue)
 
